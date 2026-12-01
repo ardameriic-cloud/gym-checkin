@@ -1,0 +1,19 @@
+{
+  "name": "Gym Check-in",
+  "short_name": "Gym Check-in",
+  "description": "Spora Geliyor Muyuz? Arkadaş grubu için gerçek zamanlı gym check-in uygulaması.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#000000",
+  "background_color": "#000000",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
